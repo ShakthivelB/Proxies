@@ -37,16 +37,6 @@ Internet
 - Traffic verification with `curl`
 - Basic troubleshooting
 
-## Repository Structure
-
-```text
-python-proxy-tor-lab/
-├── proxy.py
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
 ## Architecture
 
 ### 1. Direct Connection
